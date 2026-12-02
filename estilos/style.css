@@ -48,3 +48,21 @@ iframe#tela {
     transform: translate(-50%, -50%);
 
 }
+
+section#redes-sociais img {
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+section#redes-sociais {
+    text-align: right;
+}
+
+section#redes-sociais img:hover {
+    transform: scale(1.2);
+    transition: all 0.2s ease-in-out;
+    border: 2px solid #fff;
+}
